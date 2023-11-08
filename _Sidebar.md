@@ -11,10 +11,10 @@
 ## [[🔥 불로그|🔥-불로그]]
 
 <details>
-<summary>2주차 포스트</summary>
+<summary>1주차 포스트</summary>
 <div markdown="1">
 
-- [[포스트|https://www.naver.com]]
+- [[NoSQL은 뭔데?|https://maybe-gamsung.notion.site/NoSQL-16c8fa4b1ff84f86a321c87aa66e1504?pvs=4]]
 </div>
 </details>
 
