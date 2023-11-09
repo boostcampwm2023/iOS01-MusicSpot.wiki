@@ -16,6 +16,8 @@
 
 - [[🍖 NoSQL은 뭔데?|https://maybe-gamsung.notion.site/NoSQL-16c8fa4b1ff84f86a321c87aa66e1504?pvs=4]]
 - [[🧸 라이브러리-프레임워크-패키지 무슨 차이인데?|https://maybe-gamsung.notion.site/7f6f89d968c04f6dac03dc4dda0b241b?pvs=4]]
+- [[🐦 SwiftLint, SwiftFormat|https://www.notion.so/maybe-gamsung/SwiftLint-SwiftFormat-d69dbfca573f455c8f70a08adeda1e69?pvs=4]]
+- [[🤖 Fastlane, 사용법과 원리|https://www.notion.so/maybe-gamsung/Fastlane-c9e5137f09b94ffa9ee4bcc83eacc994?pvs=4]]
 </div>
 </details>
 
