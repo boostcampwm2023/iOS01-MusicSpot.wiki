@@ -28,6 +28,7 @@
 <div markdown="1">
 
 - [[☕ Week01 데일리 스크럼|☕-Week01-데일리-스크럼]]
+- [[☕ Week02 데일리 스크럼|☕-Week02-데일리-스크럼]]
 
 </div>
 </details>
