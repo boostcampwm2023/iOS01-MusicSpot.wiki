@@ -3,7 +3,7 @@
 ## [[⭐ 프로젝트 소개|Home]]
 
 - [[📚 그라운드 룰|📚-그라운드-룰]]
-- [[🎨 기획/디자인|https://www.figma.com/file/m3iCljtg84XAmVyy2RNdDj/UI-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=2%3A3&mode=design&t=wWzbJ98AQnvldcBr-1]]
+- [[🎨 기획/디자인|https://www.figma.com/file/m3iCljtg84XAmVyy2RNdDj/UI-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=789%3A1274&mode=design&t=5DxLFumMFIkZllqT-1]]
 - [[📃 템플릿|📃-탬플릿]]
 - [[🧰 기술 스택|🧰-기술-스택]]
 - [[🤝 협업 전략|🤝-협업-전략]]
