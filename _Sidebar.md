@@ -28,7 +28,51 @@
 <div markdown="1">
 
 - [[☕ Week01 데일리 스크럼|☕-Week01-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>2주차 스프린트</summary>
+<div markdown="2">
+
 - [[☕ Week02 데일리 스크럼|☕-Week02-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>3주차 스프린트</summary>
+<div markdown="3">
+
+- [[☕ Week03 데일리 스크럼|☕-Week03-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>4주차 스프린트</summary>
+<div markdown="4">
+
+- [[☕ Week04 데일리 스크럼|☕-Week04-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>5주차 스프린트</summary>
+<div markdown="5">
+
+- [[☕ Week05 데일리 스크럼|☕-Week05-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>6주차 스프린트</summary>
+<div markdown="6">
+
+- [[☕ Week06 데일리 스크럼|☕-Week06-데일리-스크럼]]
 
 </div>
 </details>
