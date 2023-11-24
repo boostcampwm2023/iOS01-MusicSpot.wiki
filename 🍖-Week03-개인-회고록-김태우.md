@@ -2,7 +2,7 @@
 ### 좋았던 점
 - 왜? 라는 부분을 알 수 있었다.
 - 기존의 불편함을 해소할 수 있었다.
-- wiki의 불로그에 정리
+- https://musicspot.notion.site/f35cfea3e6bf454398dc612a892e5c0a?v=c1d8f43a0f9b4468aca81ac45d770e95&p=6a845439466f431ea4281fc09d938648&pm=s
 ### 아쉬운 점
 - github action을 사용하지 못해 완전 자동화는 수행하지 못했다.
 - 그래서 아직 server에 직접 접근을 해야하는 상황이 발생
