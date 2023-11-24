@@ -81,6 +81,9 @@
 - [[👻 Week02 개인 회고록 임정훈|👻-Week02-개인-회고록-임정훈]]
 
 </div>
+</details>
+
+<details>
 <summary>📝 3주차 주간 회고</summary>
 <div markdown="3">
 
@@ -93,3 +96,4 @@
 
 </div>
 </details>
+
