@@ -27,6 +27,7 @@
 
 </div>
 </details>
+
 ## 🏃‍♂️ 주간 스프린트
 
 <details>
