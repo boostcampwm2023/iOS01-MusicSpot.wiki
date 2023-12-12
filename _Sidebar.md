@@ -10,7 +10,23 @@
 - [[🤝 협업 전략|🤝-협업-전략]]
 
 ## [[🔥 불로그|https://musicspot.notion.site/f35cfea3e6bf454398dc612a892e5c0a?v=c1d8f43a0f9b4468aca81ac45d770e95&pvs=4]]
+<details>
+<summary>BE</summary>
+<div markdown="1">
 
+- [[☕ Week01 데일리 스크럼|☕-Week01-데일리-스크럼]]
+
+</div>
+</details>
+
+<details>
+<summary>iOS</summary>
+<div markdown="2">
+
+- [[☕ Week02 데일리 스크럼|☕-Week02-데일리-스크럼]]
+
+</div>
+</details>
 ## 🏃‍♂️ 주간 스프린트
 
 <details>
