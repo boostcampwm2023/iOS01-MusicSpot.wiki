@@ -13,7 +13,7 @@
 <summary>BE</summary>
 <div markdown="1">
 
-- [[🧾-김태우-불로그제목|🧾-NoSQL이 뭔데?]]
+- [[🧾-NoSQL이 뭔데?|🧾-NoSQL이 뭔데?]]
 
 </div>
 <div markdown="1">
