@@ -3,8 +3,10 @@
 
 ## 과정
 ### NoSQL은 뭘까?
-이 부분은 노마드 코더의 니콜라스쌤의 내용을 정리했습니다.<br>
-https://www.youtube.com/watch?v=Q_9cFgzZr8Q<br>
+이 부분은 노마드 코더의 니콜라스쌤의 내용을 정리했습니다.
+
+https://www.youtube.com/watch?v=Q_9cFgzZr8Q
+
 NoSQL은 말 그대로 SQL이 아닙니다. → 그게 뭐야 장난해?
 
 진짜 뜻이 Not Only SQL 또는, Not SQL 입니다.
@@ -16,4 +18,11 @@ NoSQL은 말 그대로 SQL이 아닙니다. → 그게 뭐야 장난해?
 실제로 NoSQL에는 그 종류에 따라 사용하는 DB가 결정됩니다.
 
 대표적으로는 Document DB, Key Value DB 그리고 Graph DB가 있습니다.
+
+### Document VS Key Vs Graph
+- DocumentDB(Mongo DB)
+  - JSON 형태로 데이터를 저장합니다.
+  - RDB처럼 행과 열을 통한 스키마 형태가 아닙니다.
+  - 즉 사용자가 원하는 어떠한 데이터도 저장이 가능합니다.
+  - 그래서 데이터의 구조가 엄청 유연합니다.
 
