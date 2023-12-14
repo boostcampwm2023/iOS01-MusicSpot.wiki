@@ -13,12 +13,12 @@
 <summary>BE</summary>
 <div markdown="1">
 
-- [[🧾NoSQL이 뭐야?|🧾NoSQL이 뭐야?]]
+- [[🧾-김태우-NoSQL이 뭐야?|🧾NoSQL이 뭐야?]]
 
 </div>
 <div markdown="1">
 
-- [[🧾-김태우-불로그제목|🧾-김태우-불로그제목]]
+- [[🧾-김태우-너무 자유로운 구조는 초보 개발자를 불안하게 해요!|🧾너무 자유로운 구조는 초보 개발자를 불안하게 해요!]]
 
 </div>
 <div markdown="1">
