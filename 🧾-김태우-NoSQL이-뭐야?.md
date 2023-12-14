@@ -4,7 +4,7 @@
 ## 과정
 ### NoSQL은 뭘까?
 이 부분은 노마드 코더의 니콜라스쌤의 내용을 정리했습니다.<br>
-https://www.youtube.com/watch?v=Q_9cFgzZr8Q
+https://www.youtube.com/watch?v=Q_9cFgzZr8Q<br>
 NoSQL은 말 그대로 SQL이 아닙니다. → 그게 뭐야 장난해?
 
 진짜 뜻이 Not Only SQL 또는, Not SQL 입니다.
